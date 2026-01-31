@@ -1,0 +1,112 @@
+.liquidity-container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.04);
+}
+
+.liquidity-header {
+  margin-bottom: 24px;
+}
+
+.liquidity-header h2 {
+  color: #222b45;
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.liquidity-form {
+  background: #f7f8fa;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.plus-divider {
+  text-align: center;
+  font-size: 24px;
+  color: #8f9bb3;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+.pool-info {
+  background: #f7f8fa;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.info-row:last-child {
+  margin-bottom: 0;
+}
+
+.info-row span:first-child {
+  color: #8f9bb3;
+}
+
+.info-row span:last-child {
+  color: #222b45;
+  font-weight: 600;
+}
+
+.info-text {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #8f9bb3;
+  font-style: italic;
+}
+
+.multi-step-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.add-button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  background: #222b45;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(34, 43, 69, 0.08);
+}
+
+.add-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .liquidity-container {
+    padding: 16px;
+  }
+
+  .liquidity-header h2 {
+    font-size: 20px;
+  }
+}
+
+
+
+

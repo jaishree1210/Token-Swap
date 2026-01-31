@@ -1,0 +1,204 @@
+.remove-liquidity-container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.04);
+}
+
+.remove-header {
+  margin-bottom: 24px;
+}
+
+.remove-header h2 {
+  color: #222b45;
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.remove-form {
+  background: #f7f8fa;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.liquidity-info {
+  background: #f7f8fa;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.percentage-selector {
+  margin: 20px 0;
+}
+
+.percentage-selector label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #8f9bb3;
+  font-weight: 500;
+}
+
+.percentage-display {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+  color: #222b45;
+  margin-bottom: 16px;
+}
+
+.percentage-slider {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  background: #e4e9f2;
+  outline: none;
+  -webkit-appearance: none;
+  margin-bottom: 16px;
+}
+
+.percentage-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ff3d71;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(250, 112, 154, 0.4);
+}
+
+.percentage-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ff3d71;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 12px rgba(250, 112, 154, 0.4);
+}
+
+.percentage-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+}
+
+.percentage-buttons button {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #e4e9f2;
+  background: white;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.percentage-buttons button.active {
+  background: #ff3d71;
+  color: #fff;
+  border: none;
+}
+
+.estimated-amounts {
+  background: #f7f8fa;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 20px 0;
+}
+
+.estimated-amounts h3 {
+  font-size: 14px;
+  color: #8f9bb3;
+  margin: 0 0 16px 0;
+  font-weight: 500;
+}
+
+.amount-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.amount-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.amount-row:last-child {
+  margin-bottom: 0;
+}
+
+.amount-row .token-symbol {
+  font-weight: 600;
+  color: #8f9bb3;
+  font-size: 14px;
+}
+
+.amount-row .amount-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #222b45;
+}
+
+.remove-button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  background: #222b45;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.remove-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(34, 43, 69, 0.08);
+}
+
+.remove-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.no-liquidity-message {
+  text-align: center;
+  padding: 40px 20px;
+  color: #8f9bb3;
+}
+
+.no-liquidity-message p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.no-liquidity-message p:first-child {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222b45;
+}
+
+@media (max-width: 600px) {
+  .remove-liquidity-container {
+    padding: 16px;
+  }
+
+  .remove-header h2 {
+    font-size: 20px;
+  }
+
+  .percentage-display {
+    font-size: 36px;
+  }
+}
